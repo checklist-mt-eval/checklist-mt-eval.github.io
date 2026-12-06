@@ -31,16 +31,21 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--body)}
 main,header,footer{max-width:68ch;margin:0 auto;padding:0 20px}
-header{padding-top:56px}
+header{padding-top:56px;padding-bottom:28px;text-align:center;border-bottom:1px solid var(--line)}
 h1,h2,h3{font-family:var(--ui);line-height:1.2;text-wrap:balance}
-h1{font-size:clamp(1.9rem,5vw,2.7rem);letter-spacing:-.02em;margin:0 0 14px}
+h1{font-size:clamp(2rem,6vw,3rem);letter-spacing:-.025em;margin:18px 0 10px}
+.venue{display:inline-block;margin:0;padding:3px 14px;border:1px solid var(--line);border-radius:99px;background:var(--panel);color:var(--accent);font:600 13px/1.6 var(--ui)}
+.subtitle{margin:0 auto 24px;max-width:34ch;color:var(--muted);font:400 clamp(1.05rem,2.6vw,1.25rem)/1.45 var(--ui);text-wrap:balance}
+.authors{margin:0;font:600 17px/1.5 var(--ui)}
 h2{font-size:1.45rem;margin:56px 0 12px}
 h3{font-size:1.05rem;margin:28px 0 6px}
 a{color:var(--accent)}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.meta{font:15px/1.5 var(--ui);color:var(--muted);margin:4px 0}
-.links{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none;font:600 15px var(--ui)}
-.links a{display:block;padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:var(--panel);text-decoration:none}
+.meta{margin:2px 0 0;font:15px/1.5 var(--ui);color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:24px 0 0;padding:0;list-style:none;font:600 15px var(--ui)}
+.links a{display:flex;align-items:center;gap:9px;padding:9px 20px;border:1px solid var(--line);border-radius:99px;background:var(--panel);color:var(--ink);text-decoration:none}
+.links a:hover{border-color:var(--accent)}
+.note{margin:20px auto 0;max-width:44ch;font:13px/1.5 var(--ui);color:var(--muted);text-wrap:balance}
 .lede{font-size:1.15rem;margin-top:32px}
 figure{margin:28px 0}
 figcaption{font:14px/1.5 var(--ui);color:var(--muted);margin-top:8px}
@@ -81,14 +86,17 @@ footer{padding-top:8px;padding-bottom:64px}
 <body>
 
 <header>
-  <h1>Did the translation work? Evaluating communicative success in machine-translated conversation</h1>
-  <p class="meta">Faiz Ghifari Haznitrama and Alice Oh · School of Computing, KAIST</p>
-  <p class="meta">Presented at the RTCA workshop, NeurIPS 2026. This post follows the latest revision of the paper, so some numbers differ from the workshop version.</p>
+  <p class="venue">RTCA Workshop · NeurIPS 2026</p>
+  <h1>Did the translation work?</h1>
+  <p class="subtitle">Evaluating Communicative Success in Machine-Translated Conversation</p>
+  <p class="authors">Faiz Ghifari Haznitrama · Alice Oh</p>
+  <p class="meta">School of Computing, KAIST</p>
   <ul class="links">
     <li><a href="https://arxiv.org/abs/2609.19885">Paper</a></li>
     <li><a href="https://github.com/faizghifari/interpreter-agent-eval">Code</a></li>
     <li><a href="https://huggingface.co/datasets/haznitrama/conversation-mt-eval-checklist">Data</a></li>
   </ul>
+  <p class="note">This post follows the latest revision of the paper, so some numbers differ from the workshop version.</p>
 </header>
 
 <main>
